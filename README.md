@@ -1,4 +1,4 @@
-# Yevmiye — İşçi Takip
+# Vardiya&Yevmiye İşçi Takip Sistemi
 
 Mobil öncelikli, React + TypeScript ile hazırlanmış iş, işçi, yoklama ve ödeme takip arayüzü.
 
